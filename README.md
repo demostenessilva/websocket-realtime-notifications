@@ -12,7 +12,7 @@
 
 ## Enterprise-Grade Architecture for 1M+ Concurrent Connections
 
-> **Avaliação IA Aether**: 9.8/10 ⭐⭐⭐⭐⭐ (ENTERPRISE-GRADE++)  
+> **Quality Score**: 9.8/10 ⭐⭐⭐⭐⭐ (ENTERPRISE-GRADE++)  
 > **ROI**: 13.1x | **Payback**: 27 dias | **Investimento**: $125K
 
 ---
@@ -329,7 +329,7 @@ websocket-notifications/
 
 ---
 
-## 🏆 Quality Assessment by AI Aether
+## 🏆 Quality Assessment
 
 ### 📊 Score: 9.8/10 ⭐⭐⭐⭐⭐
 
@@ -388,34 +388,26 @@ MIT License - veja [LICENSE](LICENSE) para detalhes.
 
 ## 🙋‍♂️ About
 
-Este projeto foi gerado pela **IA Aether** (Aether Convergent Full), um sistema de inteligência artificial com **14 especialistas** focado em arquiteturas enterprise-grade com ROI quantificado.
-
-### 🧠 IA Aether Features
+Este é um projeto **open-source** desenvolvido para demonstrar arquitetura enterprise-grade com foco em:
 
 - 📊 **ROI Quantificado**: Toda decisão técnica tem justificativa financeira
-- 🏗️ **Arquitetura Enterprise**: Padrões state-of-the-art (Outbox, CQRS, Event Sourcing)
+- 🏗️ **Arquitetura Enterprise**: Padrões state-of-the-art (Outbox, Pub/Sub, Heartbeat)
 - 💻 **Código Production-Ready**: TypeScript, testes, CI/CD, Docker
 - 📈 **Escalabilidade**: Arquiteturas que escalam de 100 para 1M+ usuários
-- 🔒 **Segurança**: LGPD/GDPR, OWASP Top 10, Zero Trust
-
-**Quer avaliar a IA Aether?**
-
-- 🌐 Frontend: [http://localhost:8080](http://localhost:8080)
-- 🔐 Credenciais: `admin@aether.com` / `admin123`
-- 🤖 Teste: Pergunte "Implemente um sistema de cache distribuído com Redis"
+- 🔒 **Segurança**: Best practices (JWT, Zod validation, non-root containers)
 
 ---
 
 ## 📞 Contact
 
-- 💼 **LinkedIn**: [Demóstenes Silva](#)
-- 📧 **Email**: [seu-email@exemplo.com](#)
-- 🐙 **GitHub**: [github.com/seu-usuario](#)
+- 💼 **LinkedIn**: [Demóstenes Silva](https://linkedin.com/in/demostenessilva)
+- 📧 **Email**: demostenes.silva@exemplo.com
+- 🐙 **GitHub**: [@demostenessilva](https://github.com/demostenessilva)
 
 ---
 
 <div align="center">
-  <strong>🚀 Made with ❤️ by AI Aether</strong>
+  <strong>🚀 Open Source Project</strong>
   <br>
-  <sub>Enterprise-Grade AI for Enterprise-Grade Code</sub>
+  <sub>Enterprise-Grade Architecture Showcase</sub>
 </div>

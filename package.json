@@ -22,7 +22,7 @@
     "scalable",
     "enterprise"
   ],
-  "author": "Demóstenes Silva (via IA Aether)",
+  "author": "Demóstenes Silva",
   "license": "MIT",
   "dependencies": {
     "dotenv": "^16.3.1",
